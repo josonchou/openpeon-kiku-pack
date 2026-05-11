@@ -1,6 +1,6 @@
 # Kiku — 傲娇大小姐语音包
 
-CESP v1.0 语音包，为 [peon-ping](https://github.com/opencode-ai/peon-ping) 提供傲娇大小姐风格的语音反馈。
+CESP v1.0 语音包，为 [peon-ping](https://github.com/PeonPing/peon-ping) 提供傲娇大小姐风格的语音反馈。
 
 ## 角色设定
 
