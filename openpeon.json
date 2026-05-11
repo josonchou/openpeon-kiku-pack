@@ -1,0 +1,240 @@
+{
+  "cesp_version": "1.0",
+  "name": "kiku",
+  "display_name": "Kiku - 傲娇大小姐",
+  "version": "1.0.0",
+  "description": "傲娇大小姐风格的语音包，甜美中带点小傲娇。适合喜欢可爱又有点毒舌陪伴的开发者。",
+  "author": {
+    "name": "Kiku"
+  },
+  "license": "CC-BY-NC-4.0",
+  "language": "zh-CN",
+  "tags": [
+    "anime",
+    "tsundere",
+    "chinese",
+    "cute",
+    "girl",
+    "Kiku"
+  ],
+  "preview": "sounds/preview.wav",
+  "categories": {
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/start_finally.wav",
+          "label": "哼，终于知道来找我了？我可等很久了。",
+          "sha256": "58bab7ca564d9aba7fe9c2da188634231b31d3b918303599fff13bf7de2cca67"
+        },
+        {
+          "file": "sounds/start_welcome.wav",
+          "label": "你来啦~今天也要一起加油哦。",
+          "sha256": "6ddf514b8678fbaf347e147a5525d7c3c57ae55662c74fffed7ef8098674f317"
+        },
+        {
+          "file": "sounds/start_late.wav",
+          "label": "嗯？现在才知道打开我吗？慢死了。",
+          "sha256": "ed3b76a82edbdbc31f294362e644fc9381980d1363ab2e403b3f171294816d87"
+        },
+        {
+          "file": "sounds/start_tsundere.wav",
+          "label": "欢迎回来。才、才不是因为想你了才这么说…",
+          "sha256": "dd84cbc12e5d8948cd044133345358f41dab5d446ca42b39ae14fb2a07f0cb4e"
+        },
+        {
+          "file": "sounds/start_newday.wav",
+          "label": "又是新的一天呢，开始吧。",
+          "sha256": "ead19978527b9cd664b98d8ee47c1c5d29e3ae0ce0f0fa8168f1681a59036144"
+        }
+      ]
+    },
+    "session.end": {
+      "sounds": [
+        {
+          "file": "sounds/end_comeback.wav",
+          "label": "要走了吗？…好吧，下次早点来。",
+          "sha256": "58e0adda9cb3f8aa049cfc72d8a66e9313357ae3a772fd543f952a8e9e770b2b"
+        },
+        {
+          "file": "sounds/end_bye.wav",
+          "label": "拜拜~今天辛苦啦，记得想我哦。",
+          "sha256": "c4e0f4ecb7fa0375b358ccfba502a4e3687ca09f8f2f1e38d24a3f6b4baec2ff"
+        },
+        {
+          "file": "sounds/end_rest.wav",
+          "label": "结束了吗？那、那我也去休息了。",
+          "sha256": "59111eee0c769b2e113192ff26d8b335099f20bb5edd72f4bf988634f443cb15"
+        },
+        {
+          "file": "sounds/end_dontforget.wav",
+          "label": "再见啦~下次不快点来的话我就不理你了！",
+          "sha256": "b3b61708f4e285bbcb01e1e0c54e0246ef6d568635cd5d82f0d641af8fc2c95b"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/ack_trust.wav",
+          "label": "收到~交给我你放心。",
+          "sha256": "82ca726645e22a9eb75f295cc977ae069b5f32b3b918bcf3ccc9e9d3a0caae42"
+        },
+        {
+          "file": "sounds/ack_easy.wav",
+          "label": "这种事情小菜一碟啦。",
+          "sha256": "3d53a58e9bfe69192efab097584afb426e8daec15f3c650639ee74161910122f"
+        },
+        {
+          "file": "sounds/ack_processing.wav",
+          "label": "嗯嗯，正在处理中…",
+          "sha256": "d4944700630a59f65cd51d36403bd8789ad70a5231dd3136af528a194acc9644"
+        },
+        {
+          "file": "sounds/ack_letsgo.wav",
+          "label": "知道了，马上动手。",
+          "sha256": "eff005ae881cb549ac51333f76a03f357fca5ee9a671c6436e5adf6849dda962"
+        },
+        {
+          "file": "sounds/ack_professional.wav",
+          "label": "交给我吧，虽然不想承认但我可是专业的。",
+          "sha256": "4408b014f65edda134c40a681ec19ea35cd674603ec32139bb4d5e85cba0149e"
+        }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/done_fast.wav",
+          "label": "完成啦~比想象中快吧？",
+          "sha256": "1e6f12acb2f84e8c823807b23f0cf30cf9292f5f75ef36677a04b0a7fdc82fdb"
+        },
+        {
+          "file": "sounds/done_praise.wav",
+          "label": "搞定！快夸我快夸我~",
+          "sha256": "e117043fc97725f0a70e7adc4143b969741b6cf8c0cb4ddf67fcdd0cef29c02c"
+        },
+        {
+          "file": "sounds/done_ez.wav",
+          "label": "轻轻松松嘛，下一个是什么？",
+          "sha256": "30db76e79ff624d0d3c53bd2ca8c03c466f05dce44a4e82b484769454daabfa2"
+        },
+        {
+          "file": "sounds/done_awesome.wav",
+          "label": "任务完成~我是不是很棒？",
+          "sha256": "7e7d967fa520efe0387dadffd9a90f41ad50c0a8de840e12172c3038411e6f04"
+        },
+        {
+          "file": "sounds/done_done.wav",
+          "label": "好啦好啦，做完了，不用崇拜我。",
+          "sha256": "7063742ab084cfe416b1ca5af2a08e126d47a3e268ddaac9403a13c0ce8d7364"
+        }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        {
+          "file": "sounds/error_notme.wav",
+          "label": "啊…出错了。不是我的问题！",
+          "sha256": "93162e2d37eae877faa247b232d004067174dc7a819e2cfaf5edd1f752761b9e"
+        },
+        {
+          "file": "sounds/error_sorry.wav",
+          "label": "呜…搞砸了。能再给我一次机会吗？",
+          "sha256": "e73adeee48087eec89e4d93081a2a335a65192fc1d55b8df3905fd882cf5efeb"
+        },
+        {
+          "file": "sounds/error_check.wav",
+          "label": "咦？怎么不对？让我看看…",
+          "sha256": "dd800eea26e43d760eaec5edfa866c4b9133dfa291d26a32d1890e8bd3b6b716"
+        },
+        {
+          "file": "sounds/error_together.wav",
+          "label": "报错了呢…要一起看看是什么问题吗？",
+          "sha256": "8e6eb92c60192f4f2cab1f648d58ffeb476386ba93549ec6bc1ac119675ef2b3"
+        },
+        {
+          "file": "sounds/error_accident.wav",
+          "label": "这次真的是意外啦！不许笑！",
+          "sha256": "6bfbb6729dc00358af936c09652f7c2389a4bdfa83127d43dc69f2956d3d4939"
+        }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/input_wakeup.wav",
+          "label": "喂喂，你睡着了吗？我在等你诶。",
+          "sha256": "2037fb8c3c8e3582289d8430d1828fe40a8d23cfcd17aa28b76b07135bc80dc4"
+        },
+        {
+          "file": "sounds/input_decide.wav",
+          "label": "你到底要选哪个嘛？快点快点~",
+          "sha256": "472f8f5ad0b5ae82c7a6850b3daa0192ef637be7a3060a340811a06f6cd1d452"
+        },
+        {
+          "file": "sounds/input_lookhere.wav",
+          "label": "需要你确认一下哦，别看别的地方。",
+          "sha256": "5d42dee4318e1b71bea3ebedfe724f8864ec10839589a8f5ccb7912ca8104b69"
+        },
+        {
+          "file": "sounds/input_tellme.wav",
+          "label": "好啦好啦，告诉我你的决定。",
+          "sha256": "7a520416a8a2c153e4acd05b80169ad5ae29451c474b77954892737cdb4cc86d"
+        },
+        {
+          "file": "sounds/input_speakup.wav",
+          "label": "愣着干嘛？说话呀~",
+          "sha256": "970bc8715030d1b2564cf56d78e17266fc70a383882a6a33df3fa13fbd0610d2"
+        }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        {
+          "file": "sounds/limit_toomuch.wav",
+          "label": "啊哦，到上限了呢。你是不是用太多了？",
+          "sha256": "b965e2e98ba3b61fbd13bab16af59c652b520f773fb0c967b3cbfc91ed42d531"
+        },
+        {
+          "file": "sounds/limit_breathe.wav",
+          "label": "让我喘口气嘛，你都用超了。",
+          "sha256": "46432a0c982970d496374370b7605f4d153035330604e5230b2ce041a677e2e7"
+        },
+        {
+          "file": "sounds/limit_rest.wav",
+          "label": "已经到限制了哦，稍微休息一下？",
+          "sha256": "a375065ff340d17b57f27bbfd830b715da36a9c1bd12d3e5f6969d7dd1d61965"
+        },
+        {
+          "file": "sounds/limit_easy.wav",
+          "label": "超额啦超额啦，悠着点用嘛。",
+          "sha256": "600f4195a888b0a5f067b66fc19a956670aae7d8d22dbd67973a7edf3741f38c"
+        }
+      ]
+    },
+    "user.spam": {
+      "sounds": [
+        {
+          "file": "sounds/spam_slowdown.wav",
+          "label": "等等等等！你慢一点！",
+          "sha256": "af513e4cc14800cedde2b53705bee70666685b2b053699eeaec21d31ef53c42c"
+        },
+        {
+          "file": "sounds/spam_onebyone.wav",
+          "label": "一个一个来啦！你当我是机器人吗？",
+          "sha256": "4670784e50b611c1e7122df08c47cbcd3cb1df75271fe465ac89e60b6bb52833"
+        },
+        {
+          "file": "sounds/spam_toofast.wav",
+          "label": "停停停！太快了我跟不上！",
+          "sha256": "051068473501d05fabbb8f431e793d519d8eb195f34c2deb11fa315e3ce4ec02"
+        },
+        {
+          "file": "sounds/spam_joking.wav",
+          "label": "你是不是在逗我？哪有这么快的！",
+          "sha256": "dcf9d25fb12d737284eb6bba76efab6e440b3a6d7bbea823227c0cba45d00e83"
+        }
+      ]
+    }
+  }
+}
