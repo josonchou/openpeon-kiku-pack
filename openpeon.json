@@ -5,8 +5,10 @@
   "version": "1.0.0",
   "description": "傲娇大小姐风格的语音包，甜美中带点小傲娇。适合喜欢可爱又有点毒舌陪伴的开发者。",
   "author": {
-    "name": "Kiku"
+    "name": "Kiku",
+    "github": "josonchou"
   },
+  "homepage": "https://github.com/josonchou/openpeon-kiku-pack",
   "license": "CC-BY-NC-4.0",
   "language": "zh-CN",
   "tags": [
